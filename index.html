@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TOSSKING AJAYA ™</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      background: radial-gradient(circle at top, #12212b 0%, #090d12 70%);
+      color: #ffffff;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 400px;
+      background-color: #161b22;
+      border: 1px solid #262e38;
+      border-radius: 22px;
+      padding: 36px 24px 32px;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+
+    h1 {
+      font-size: 25px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      margin-bottom: 22px;
+      text-transform: uppercase;
+      color: #ffffff;
+    }
+
+    .highlight-box {
+      background-color: #e6e600;
+      color: #111111;
+      font-weight: 700;
+      font-size: 14.5px;
+      line-height: 1.4;
+      padding: 13px 16px;
+      border-radius: 10px;
+      margin-bottom: 26px;
+    }
+
+    .timer-text {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: #9ca3af;
+      letter-spacing: 0.4px;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+    }
+
+    .timer-text span {
+      color: #22c55e;
+      font-weight: 700;
+      text-transform: lowercase;
+    }
+
+    .cta-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      width: 100%;
+      background-color: #822708;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 800;
+      line-height: 1.3;
+      padding: 15px 18px;
+      border-radius: 14px;
+      border: 2.5px solid #ffffff;
+      box-shadow: 0 0 22px rgba(45, 212, 191, 0.35);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      margin-bottom: 34px;
+    }
+
+    .cta-btn:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 28px rgba(45, 212, 191, 0.55);
+    }
+
+    .cta-btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-text {
+      flex: 1;
+      text-align: center;
+    }
+
+    .tg-icon {
+      width: 32px;
+      height: 32px;
+      background-color: #ffffff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .tg-icon svg {
+      width: 18px;
+      height: 18px;
+      fill: #822708;
+      margin-right: 2px;
+    }
+
+    .divider {
+      border: none;
+      border-top: 1px solid #262e38;
+      margin-bottom: 20px;
+    }
+
+    .disclaimer {
+      font-size: 11.5px;
+      line-height: 1.5;
+      color: #8b949e;
+      margin-bottom: 18px;
+    }
+
+    .credit {
+      font-size: 13.5px;
+      color: #d1d5db;
+    }
+
+    .credit a {
+      color: #3b82f6;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>TOSSKING AJAYA ™</h1>
+
+    <div class="highlight-box">
+      Accurate analysis • Match Update • Right Pred!ction
+    </div>
+
+    <div class="timer-text">
+      FREE JOINING ENDS IN <span id="countdown">10s</span>
+    </div>
+
+    <a href="https://t.me/+WbgLP78cqawyZGJl" target="_blank" rel="noopener noreferrer" class="cta-btn">
+      <span class="btn-text">JOIN TELEGRAM FOR NEW UPDATE</span>
+      <span class="tg-icon">
+        <svg viewBox="0 0 24 24">
+          <path d="M21.9 3.6c-.3-.3-.8-.4-1.2-.2L2.6 10.6c-.5.2-.8.6-.8 1.1s.3.9.8 1.1l4.6 1.6 1.8 5.5c.1.4.5.7.9.8h.2c.4 0 .7-.2.9-.5l2.6-3.4 4.8 3.6c.3.2.6.3.9.3.2 0 .4 0 .6-.1.4-.2.7-.6.8-1l2.5-14.7c.1-.5-.1-.9-.3-1.3zM9.6 14.3l8.6-7.7-6.9 8.7-.3 3.1-1.4-4.1z"/>
+        </svg>
+      </span>
+    </a>
+
+    <hr class="divider" />
+
+    <p class="disclaimer">
+      Disclaimer: This channel shares cricket updates, analysis, and general information for fans. It does not promote betting or gambling. No outcomes are guaranteed. Please verify independently and act responsibly.
+    </p>
+
+    <div class="credit">
+      Ads by <a href="https://t.me/+WbgLP78cqawyZGJl" target="_blank">Anurag Ads Agency</a>
+    </div>
+  </div>
+
+  <script>
+    let timeLeft = 10;
+    const countdownEl = document.getElementById("countdown");
+
+    const timer = setInterval(() => {
+      timeLeft--;
+      if (timeLeft > 0) {
+        countdownEl.textContent = timeLeft + "s";
+      } else {
+        countdownEl.textContent = "0s";
+        clearInterval(timer);
+      }
+    }, 1000);
+  </script>
+
+</body>
+</html>
